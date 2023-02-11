@@ -32,5 +32,5 @@ The installation steps are the same as with the regular Astrobee, with these dif
 
 ## Extra notes:
 
-Some of the thirdparty packages depend on OpenCV.Most of them are compatible with OpenCV4, with the exception of DLib. I forked the repository (https://github.com/ana-GT/DLib) and added a few changes to make it compatible with OpenCV 4.x. This fork is now being used instead of the original one. Ideally, it would be better if the fork is in Marina's or Brian's github accounts, to keep things uniform. 
+Some of the thirdparty packages depend on OpenCV.Most of them are compatible with OpenCV4, with the exception of DLib. I forked the repository (https://github.com/ana-GT/DLib) and added a few changes to make it compatible with OpenCV 4.x (branch v1.1-free-opencv4). This fork is now being used instead of the original one. Ideally, it would be better if the fork is in Marina's or Brian's github accounts, to keep things uniform. 
  
