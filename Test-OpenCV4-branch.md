@@ -6,7 +6,7 @@ The installation steps are the same as with the regular Astrobee, with these dif
 
 1. Install OpenCV 4.2 in your system. Your system (20.04) already has OpenCV 4.2, however, you need the *opencv-contrib* non-free modules (specifically xfeatures2d), as the astrobee's vision_common and interest_point packages use that library.  
 
-#. Clean up your system from old installations of Alvar and OpenCV3.3.1.
+2. Clean up your system from old installations of Alvar and OpenCV3.3.1.
 
 
 ## Installation:
