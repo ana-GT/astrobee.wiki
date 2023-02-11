@@ -24,7 +24,7 @@ The installation steps are the same as with the regular Astrobee, with these dif
    pushd $ASTROBEE_WS/src
    git clone https://github.com/ros-perception/ar_track_alvar
    cd ar_track_alvar
-   git fetch origin pull/89/head/noetic_devel_opencv4
+   git fetch origin pull/89/head:noetic_devel_opencv4
    git checkout noetic_devel_opencv4
 
 3. Follow the rest of Astrobee installation steps as usual.
